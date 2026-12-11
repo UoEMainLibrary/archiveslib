@@ -1,11 +1,11 @@
 <?php include "../includes/header.php";
     include "../../mgt_config/sql.php";
 
- $id_link = mysql_connect($hostname, $username, $password);
+ $id_link = mysqli_connect($hostname, $username, $password, $dbname);
 
   ## check the database can be accessed
 	
-	if (!$id_link || !mysql_select_db($dbname)):
+	if (!$id_link):
 	$pagetitle= "Error";
 	include "parts/pagetitle.php";	
 include "../includes/lowerheader.php";
